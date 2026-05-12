@@ -1,7 +1,7 @@
 __pycache__/
 .venv/
 .vscode/
-images/
+/Vanad
 .DS_Store
 *.ipynb
 
